@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Accutrac"
+    id="id-a9f54537f65a46929426362befd6042a"
+    documentation="Accutrac (owned by Iron Mountain) is the agency’s centralised Records Management System (RMS). &#xA;It is designed to track and manage the entire lifecycle of a document.&#xA; Its primary strength is &quot;unified visibility,&quot; meaning it tracks physical paper files sitting in a Homes England&#xA; office, boxed records stored off-site in an Iron Mountain warehouse, and electronic records, &#xA;all through a single interface.&#xA;&#xA;This is probably something that can be retired while there are paper records and Iron Mountian&#xA;are in play.&#xA;There should be a quick check to see:&#xA;&#x9;1. Does it play nocely with the new and tidied sharepoint etc?&#xA;&#x9;2. Does it play nicely with CoPilot?"/>

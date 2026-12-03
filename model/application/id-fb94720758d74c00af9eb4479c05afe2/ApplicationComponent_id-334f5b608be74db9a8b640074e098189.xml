@@ -2,7 +2,7 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="PCS"
     id="id-334f5b608be74db9a8b640074e098189"
-    documentation="Feeder system that writes financial/operational data into the eFin database. Flagged as the highest-risk feeder system in this architecture, as it is not hosted within Azure but sits in a separate VPC/subnet, increasing the attack surface relative to the other feeder systems.">
+    documentation="Project Control System&#xA;https://docs.google.com/presentation/d/1tZUHcAqvbI1eBN3B3c300-b8i10ddIKA/edit?slide=id.p3#slide=id.p3&#xA;&#xA;Project management capability focused at the higher end - the ‘project controls’ and ‘project lifecycle’ space &#xA;rather than the detailed ‘operational project management’.&#xA;&#xA;Feeder system that writes financial/operational data into the eFin database. &#xA;Flagged as the highest-risk feeder system in this architecture, as it is not hosted within Azure but sits in a separate VPC/subnet, &#xA;increasing the attack surface relative to the other feeder systems.">
   <properties
       key="Owner"
       value="Homes England"/>

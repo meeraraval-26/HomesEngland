@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="mailtrap"
+    id="id-e4dd09ede6b5464e9e134876c8b4fa60"
+    documentation="Used as a &quot;Sandbox&quot; environment. &#xA;When developers are building or updating systems like the Investment AHP Portal or HTB PM, &#xA;they need to test automated emails (like password resets or bid confirmations) without actually &#xA;sending them to real customers. Mailtrap &quot;traps&quot; these emails in a safe virtual inbox, &#xA;allowing the team to inspect the HTML formatting, check for spam triggers, and ensure links work &#xA;correctly before the system goes live"/>
