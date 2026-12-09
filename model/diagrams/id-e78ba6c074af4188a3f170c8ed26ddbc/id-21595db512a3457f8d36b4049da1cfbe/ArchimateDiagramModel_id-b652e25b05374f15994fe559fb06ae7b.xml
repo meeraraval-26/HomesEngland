@@ -3,7 +3,7 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="eFin Current State"
     id="id-b652e25b05374f15994fe559fb06ae7b"
-    documentation="Homes England's core financial ledger and reporting system, version 5.5, hosted in Hampshire and managed by HE. Acts as the backbone of HE's ledger operations — if it goes down, all dependent ledger processes are affected. Runs on end-of-life technology (Oracle 8, Java, Oracle WebLogic 3) with no OpenID, REST, or modern token-based authentication support. Has no native reporting capability; SAP BI provides reporting via direct database access.">
+    documentation="Homes England's core financial ledger and reporting system, version 5.5, hosted in Hampshire and managed by HE. &#xA;Acts as the backbone of HE's ledger operations — if it goes down, all dependent ledger processes are affected. &#xA;Runs on end-of-life technology (Oracle 8, Java, Oracle WebLogic 3) with no OpenID, REST, or modern token-based authentication support. &#xA;Has no native reporting capability; SAP BI provides reporting via direct database access.">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-3e826c7cb01e4e5cab2081f571bfa676">

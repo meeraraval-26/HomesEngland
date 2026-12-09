@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Trello"
+    id="id-0aa0cefcef1b459e9ad1220c3de1430a"
+    documentation="Trello is often the &quot;go-to&quot; for non-technical teams (like Marketing, HR, or internal project groups) &#xA;who need a flexible, highly visual way to manage day-to-day activities&#xA;&#xA;There doesnt seem any advantage in trying to retire this, since if users need it they'll&#xA;just get it under their own steam.&#xA;Probably better to &quot;formalize&quot; its enterprise adoption if this hasnt already been done."/>

@@ -2,7 +2,7 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="SAP BI"
     id="id-808dff46ac4f47a3bd409830ab76a323"
-    documentation="Provides reporting capability for eFin, since eFin has no native reporting of its own. Connects with direct database access rather than through an API or reporting-specific interface, meaning changes to the eFin database schema carry risk of breaking SAP BI reports.">
+    documentation="Provides reporting capability for eFin, since eFin has no native reporting of its own. &#xA;Connects with direct database access rather than through an API or reporting-specific interface, &#xA;meaning changes to the eFin database schema carry risk of breaking SAP BI reports.">
   <properties
       key="Owner"
       value="Homes England"/>
